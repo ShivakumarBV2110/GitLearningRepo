@@ -13,5 +13,9 @@ public class AdditionClass {
 		
 		
 		if (a+b == c) System.out.println("Equal");
+	//=================================================================	
+		
+		if (a+b == c) System.out.println("Equal");
+
 	}
 }
