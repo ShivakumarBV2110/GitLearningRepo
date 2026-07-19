@@ -3,5 +3,34 @@
   <groupId>GitLearningProject</groupId>
   <artifactId>GitLearningProject</artifactId>
   <version>0.0.1-SNAPSHOT</version>
+  
   <name>GitLearningProject</name>
+  
+  <!-- Add dependencies here -->
+    <dependencies>
+
+        <!-- Selenium -->
+        <dependency>
+            <groupId>org.seleniumhq.selenium</groupId>
+            <artifactId>selenium-java</artifactId>
+            <version>4.35.0</version>
+        </dependency>
+
+        <!-- TestNG -->
+        <dependency>
+            <groupId>org.testng</groupId>
+            <artifactId>testng</artifactId>
+            <version>7.11.0</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- WebDriverManager -->
+        <dependency>
+            <groupId>io.github.bonigarcia</groupId>
+            <artifactId>webdrivermanager</artifactId>
+            <version>6.3.2</version>
+        </dependency>
+
+    </dependencies>
+
 </project>
