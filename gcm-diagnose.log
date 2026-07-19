@@ -1,0 +1,180 @@
+﻿Diagnose log at 2026-07-19T12:29:34Z
+
+AppPath: C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\mingw64\bin\
+Version: 2.9.0+194ba290ce533465310d50f811684ab180536ae7
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26200)
+Reading environment variables... OK
+ Variables:
+OneDriveConsumer=C:\Users\Shivakumar BV\OneDrive
+ProgramFiles(x86)=C:\Program Files (x86)
+MSYSTEM=MINGW64
+ProgramW6432=C:\Program Files
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 140 Stepping 1, GenuineIntel
+TMP=C:\Users\SHIVAK~1\AppData\Local\Temp
+PROCESSOR_ARCHITECTURE=AMD64
+DriverData=C:\Windows\System32\Drivers\DriverData
+Path=C:/Program Files/Git/mingw64/libexec/git-core;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\Shivakumar BV\bin;C:\Program Files\Java\bin;C:\Users\Shivakumar BV\AppData\Roaming\fire-flink-client\JDK\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\Shivakumar BV\AppData\Local\Android\Sdk\platform-tools;C:\Users\Shivakumar BV\AppData\Local\Android\Sdk\emulator;C:\Users\Shivakumar BV\AppData\Local\Android\Sdk\tools;C:\Users\Shivakumar BV\AppData\Local\Android\Sdk\tools\bin;C:\Program Files\Java\jdk-17.0.18\bin;C:\Program Files\nodejs\;C:\Users\Shivakumar BV\AppData\Local\Android\Sdk\platform-tools;C:\Users\Shivakumar BV\AppData\Local\Android\Sdk\tools;C:\Program Files\Git\cmd;C:\Users\Shivakumar BV\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\Shivakumar BV\AppData\Local\Programs\Python\Python313\;C:\Users\Shivakumar BV\AppData\Local\Programs\Python\Launcher\;C:\Users\Shivakumar BV\.local\bin;C:\Users\Shivakumar BV\AppData\Roaming\fire-flink-client\JDK\bin;C:\Users\Shivakumar BV\AppData\Local\Microsoft\WindowsApps;C:\Users\Shivakumar BV\AppData\Local\Android\Sdk\platform-tools;C:\Users\Shivakumar BV\AppData\Local\Android\Sdk\emulator;C:\Users\Shivakumar BV\AppData\Local\Android\Sdk\tools;C:\Users\Shivakumar BV\AppData\Local\Android\Sdk\tools\bin;C:\Program Files\Java\jdk-17.0.18\bin;C:\Users\Shivakumar BV\AppData\Roaming\npm;C:\Users\Shivakumar BV\AppData\Local\Android\Sdk\tools\lib\x86_64;C:\Users\Shivakumar BV\AppData\Local\Android\Sdk;C:\Users\Shivakumar BV\AppData\Local\Android\Sdk\platform-tools;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\Shivakumar BV\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\Git\bin;
+NODE_HOME=C:\Program Files\nodejs
+PROCESSOR_REVISION=8c01
+TEMP=C:\Users\SHIVAK~1\AppData\Local\Temp
+USERPROFILE=C:\Users\Shivakumar BV
+EFC_6548_4126798990=1
+LOGONSERVER=\\FF-SHIVAKUMAR
+TERM=xterm-256color
+USERNAME=Shivakumar BV
+SystemRoot=C:\WINDOWS
+GIT_EXEC_PATH=C:/Program Files/Git/mingw64/libexec/git-core
+PLINK_PROTOCOL=ssh
+OneDrive=C:\Users\Shivakumar BV\OneDrive
+CommonProgramFiles=C:\Program Files\Common Files
+ProgramData=C:\ProgramData
+LC_CTYPE=C.UTF-8
+HOMEPATH=\Users\Shivakumar BV
+COMPUTERNAME=FF-SHIVAKUMAR
+EFC_6548_1592913036=1
+ALLUSERSPROFILE=C:\ProgramData
+CommonProgramW6432=C:\Program Files\Common Files
+SESSIONNAME=Console
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+HOMEDRIVE=C:
+windir=C:\WINDOWS
+GIT_TRACE2_PARENT_SID=ec15d8e3-90b3-4a7b-b94a-44a772e2d8d3
+SystemDrive=C:
+NUMBER_OF_PROCESSORS=8
+OS=Windows_NT
+ProgramFiles=C:\Program Files
+ComSpec=C:\WINDOWS\system32\cmd.exe
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+HOME=C:\Users\Shivakumar BV
+PSModulePath=C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+JAVA_HOME=C:\Users\Shivakumar BV\AppData\Roaming\fire-flink-client\JDK
+PROMPT=$P$G
+TMPDIR=C:\Users\SHIVAK~1\AppData\Local\Temp
+APPDATA=C:\Users\Shivakumar BV\AppData\Roaming
+USERDOMAIN=FF-SHIVAKUMAR
+PROCESSOR_LEVEL=6
+LOCALAPPDATA=C:\Users\Shivakumar BV\AppData\Local
+USERDOMAIN_ROAMINGPROFILE=FF-SHIVAKUMAR
+COLORTERM=truecolor
+PUBLIC=C:\Users\Public
+ANDROID_SWT=C:\Users\Shivakumar BV\AppData\Local\Android\Sdk\tools\lib\x86_64
+ANDROID_HOME=C:\Users\Shivakumar BV\AppData\Local\Android\Sdk
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\Shivakumar BV\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\Shivakumar BV\AppData\Local\Temp\c37441199bb7e2fc32230f1c'... OK
+Reading from temporary file 'C:\Users\Shivakumar BV\AppData\Local\Temp\c37441199bb7e2fc32230f1c'... OK
+Deleting temporary file 'C:\Users\Shivakumar BV\AppData\Local\Temp\c37441199bb7e2fc32230f1c'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\Shivakumar BV
+UserDataDirectoryPath: C:\Users\Shivakumar BV\.gcm
+GetCurrentDirectory(): C:\Users\Shivakumar BV\OneDrive\Desktop\DataDriven_FrameWork\GitLearningProject
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com... OK
+Sending HEAD request to https://example.com... OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:53458/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.55.0.windows.3'
+Locating current repository...Git repository at 'C:/Users/Shivakumar BV/OneDrive/Desktop/DataDriven_FrameWork/GitLearningProject/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=schannel
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/Shivakumar BV/.gitconfig	user.name=ShivakumarBV2110
+file:C:/Users/Shivakumar BV/.gitconfig	user.email=bvshivakumar3@gmail.com
+file:C:/Users/Shivakumar BV/.gitconfig	credential.helper=manager
+file:C:/Users/Shivakumar BV/.gitconfig	credential.https://github.com.usehttppath=true
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/ShivakumarBV2110/GitLearningRepo.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\Shivakumar BV\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\Shivakumar BV\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+
