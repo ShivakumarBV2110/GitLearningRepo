@@ -8,5 +8,10 @@ public class AdditionClass {
 		int a =10;
 		int b = 20;
 		System.out.println("Sum : "+ (a+b));
+		
+		int c = 30;
+		
+		
+		if (a+b == c) System.out.println("Equal");
 	}
 }
