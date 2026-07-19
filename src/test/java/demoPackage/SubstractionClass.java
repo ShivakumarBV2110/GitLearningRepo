@@ -9,11 +9,14 @@ public class SubstractionClass {
 		
 		System.out.println("Value is "+(a-b));
 <<<<<<< HEAD
+<<<<<<< HEAD
 		
 		System.out.println("Value is "+(b-a));
 
 		
 =======
 >>>>>>> f42d0723b343bedf35baa1fbbcb2bcd0f94d90aa
+=======
+>>>>>>> main
 	}
 }
